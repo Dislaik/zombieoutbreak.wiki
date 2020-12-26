@@ -8,5 +8,5 @@ self.Exists()
 ```lua
 local _Player = Player(source)
 local PlayerExist = _Player.Exists()
-print(PlayerExist) --Returns true or false
+print(PlayerExist) -- Returns true or false
 ```
