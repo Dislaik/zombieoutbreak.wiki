@@ -2,20 +2,24 @@
 
 [Installation](https://github.com/Dislaik/zombieoutbreak/wiki/installation)
 
-**Scripting Manual**
-- Modules  
+**Scripting Manual**  
+
+*Modules*  
 [Client](https://github.com/Dislaik/zombieoutbreak/wiki/client)  
 [Client-Server](https://github.com/Dislaik/zombieoutbreak/wiki/client-server)  
-[Server](https://github.com/Dislaik/zombieoutbreak/wiki/server)
-- Data  
+[Server](https://github.com/Dislaik/zombieoutbreak/wiki/server)  
+
+*Data*  
 [Config](https://github.com/Dislaik/zombieoutbreak/wiki/config)  
 [Translation](https://github.com/Dislaik/zombieoutbreak/wiki/translation)
 ***
-**Client Side**
-- Player Module
-  - [Identifer](https://github.com/Dislaik/zombieoutbreak/wiki/player-identifier)
+**Client Side**  
+
+*Functions*  
+[Identifer](https://github.com/Dislaik/zombieoutbreak/wiki/player-identifier)
 ***
 **Server Side**  
+
 *Functions*  
-[Register Item](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Item)  
-[Identifier](https://github.com/Dislaik/zombieoutbreak/wiki/Identifier)
+[Register.Item](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Item)  
+[Player.Identifier](https://github.com/Dislaik/zombieoutbreak/wiki/Identifier)
