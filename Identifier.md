@@ -8,5 +8,5 @@ self.Identifier()
 ```lua
 local _Player = Player(source)
 local Identifier = _Player.Identifier()
-print(Identifier) Returns player identifier
+print(Identifier) -- Returns player identifier
 ```
