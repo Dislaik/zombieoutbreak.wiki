@@ -1,6 +1,6 @@
 #### Server-Side
 ```lua
-self.GetIdentity()
+Player.GetIdentity()
 ```
 > *This function gets player identity.*
 
