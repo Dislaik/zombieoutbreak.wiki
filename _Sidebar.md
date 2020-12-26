@@ -1,5 +1,4 @@
-[Home](https://github.com/Dislaik/zombieoutbreak/wiki)
-
+[Home](https://github.com/Dislaik/zombieoutbreak/wiki)  
 [Installation](https://github.com/Dislaik/zombieoutbreak/wiki/installation)
 
 **Scripting Manual**  
