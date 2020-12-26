@@ -16,4 +16,4 @@
   - [Identifer](https://github.com/Dislaik/zombieoutbreak/wiki/player-identifier)
 ***
 **Server Side**
-- Player Module
+[Register Item](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Item)
