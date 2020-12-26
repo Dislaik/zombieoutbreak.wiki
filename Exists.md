@@ -1,6 +1,6 @@
 #### Server-Side
 ```lua
-self.Exists()
+Player.Exists()
 ```
 > *This function determines if the player exists.*
 
