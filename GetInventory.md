@@ -1,6 +1,6 @@
 #### Server-Side
 ```lua
-self.GetInventory()
+Player.GetInventory()
 ```
 > *This function gets player inventory.*
 
