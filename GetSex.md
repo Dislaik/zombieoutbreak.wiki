@@ -2,7 +2,7 @@
 ```lua
 Player.GetSex()
 ```
-> *This function gets player group.*
+> *This function gets player sex.*
 
 #### Example
 ```lua
