@@ -4,6 +4,7 @@ Translations = {
     ["Test"] = "This is a example test"
 }
 ```
+*Load in a lua file*
 ```lua
 LoadModuleTranslations("Data/Locales/" .. "<LANG>" .. ".lua")
 
