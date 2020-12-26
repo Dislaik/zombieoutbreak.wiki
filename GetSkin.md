@@ -2,11 +2,13 @@
 ```lua
 Player.GetSkin()
 ```
-> *This function gets player inventory.*
+> *This function gets player skin.*
 
 #### Example
 ```lua
 local _Player = Player(source)
-local Inventory = _Player.GetInventory()
-print(Inventory) -- Returns a table with the player inventory
+local Skin = _Player.GetSkin()
+for i in pairs(Skin) do
+    print(i, Skin[i]) -- Returns a table with the player inventory
+end
 ```
