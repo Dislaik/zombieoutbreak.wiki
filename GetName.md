@@ -1,6 +1,6 @@
 #### Server-Side
 ```lua
-self.GetName()
+Player.GetName()
 ```
 > *This function gets player name.*
 
