@@ -16,5 +16,7 @@ Player.GetIdentity()
 ```lua
 local _Player = Player(source)
 local Identity = _Player.GetIdentity()
-print(Identity.Name) -- Returns player name
+for i in pairs(Identity) do
+    print(i, Identity[i]) -- Returns a table key-value of the player identity
+end
 ```
