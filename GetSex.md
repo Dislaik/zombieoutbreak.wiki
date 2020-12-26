@@ -7,6 +7,6 @@ Player.GetSex()
 #### Example
 ```lua
 local _Player = Player(source)
-local Sex= _Player.GetSex()
+local Sex = _Player.GetSex()
 print(Sex) -- Returns player sex
 ```
