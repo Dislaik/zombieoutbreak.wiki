@@ -1,6 +1,6 @@
 #### Server-Side
 ```lua
-self.Identifier()
+Player.Identifier()
 ```
 > *This function gets player identifier.*
 
