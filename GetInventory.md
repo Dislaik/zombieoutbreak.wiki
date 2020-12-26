@@ -8,5 +8,7 @@ self.GetInventory()
 ```lua
 local _Player = Player(source)
 local Inventory = _Player.GetInventory()
-print(Inventory) -- Returns a table with the player inventory
+for i in pairs(Inventory) do
+    print(i, Inventory[i]) -- Returns a table key-value of the player inventory
+end
 ```
