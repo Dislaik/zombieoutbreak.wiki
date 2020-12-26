@@ -16,5 +16,5 @@ self.GetIdentity()
 ```lua
 local _Player = Player(source)
 local Identity = _Player.GetIdentity()
-print(Identity.Name) --Returns player name
+print(Identity.Name) -- Returns player name
 ```
