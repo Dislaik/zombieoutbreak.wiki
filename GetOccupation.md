@@ -1,6 +1,6 @@
 #### Server-Side
 ```lua
-self.GetOccupation()
+Player.GetOccupation()
 ```
 > *This function gets player occupation.*
 
