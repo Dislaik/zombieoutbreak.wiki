@@ -1,6 +1,6 @@
 #### Server-Side
 ```lua
-self.GetGroup()
+Player.GetGroup()
 ```
 > *This function gets player group.*
 
