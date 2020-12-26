@@ -6,10 +6,7 @@ self.Identifier()
 
 #### Example
 ```lua
-RegisterNetEvent(<Module:EventName>)
-AddEventHandler(<Module:EventName>, function()
-    local _Player = Player(source)
-    local Identifier = _Player.Identifier()
-    print(Identifier) Returns player identifier
-end)
+local _Player = Player(source)
+local Identifier = _Player.Identifier()
+print(Identifier) Returns player identifier
 ```
