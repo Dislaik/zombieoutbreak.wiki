@@ -12,7 +12,7 @@ Register.Item(Item, CB)
 
 #### Example
 ```lua
-Register.Item(<Item>, function() 
+Register.Item("<Item>", function() 
     print("Item used")
 end)
 ```
