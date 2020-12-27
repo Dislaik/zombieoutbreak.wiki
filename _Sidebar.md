@@ -21,7 +21,7 @@
 [Player:DeathDetection](https://github.com/Dislaik/zombieoutbreak/wiki/Player:DeathDetection_)  
 
 *Functions*  
-[Register.Item](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Item)  
+[Register.Item](https://github.com/Dislaik/zombieoutbreak/wiki/Register.Item)  
 [Player.Identifier](https://github.com/Dislaik/zombieoutbreak/wiki/Identifier)  
 [Player.Exists](https://github.com/Dislaik/zombieoutbreak/wiki/Exists)  
 [Player.GetIdentity](https://github.com/Dislaik/zombieoutbreak/wiki/GetIdentity)  
