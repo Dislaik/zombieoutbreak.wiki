@@ -13,5 +13,5 @@ Player.AddItem(Item, Count)
 #### Example
 ```lua
 local _Player = Player(source)
-_Player.AddItem("<Item>", 1)
+_Player.AddItem("item", 1)
 ```
