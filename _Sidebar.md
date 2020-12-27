@@ -14,12 +14,14 @@
 ***
 **Client Side**  
 *Events*  
+[Player:DeathDetection](https://github.com/Dislaik/zombieoutbreak/wiki/Player:DeathDetection)  
 
 *Functions*  
-[Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/ShowNotification_)  
+[Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/ShowNotification)  
 ***
 **Server Side**  
 *Events*  
+[Player:DeathDetection](https://github.com/Dislaik/zombieoutbreak/wiki/Player:DeathDetection_)  
 
 *Functions*  
 [Register.Item](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Item)  
@@ -42,4 +44,4 @@
 [Player.RemoveWeaponAmmo](https://github.com/Dislaik/zombieoutbreak/wiki/RemoveWeaponAmmo)  
 [Player.HasWeapon](https://github.com/Dislaik/zombieoutbreak/wiki/HasWeapon)  
 [Player.CurrentWeight](https://github.com/Dislaik/zombieoutbreak/wiki/CurrentWeight)  
-[Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/ShowNotification)  
+[Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/ShowNotification_)  
