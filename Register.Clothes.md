@@ -1,4 +1,4 @@
-#### Server-Side
+#### Client-Side
 ```lua
 Register.Clothes(Item, Sex, Component, DrawableId)
 ```
