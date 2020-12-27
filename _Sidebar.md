@@ -15,7 +15,7 @@
 **Client Side**  
 
 *Functions*  
-[Identifer](https://github.com/Dislaik/zombieoutbreak/wiki/player-identifier)
+[Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/ShowNotification_)  
 ***
 **Server Side**  
 
