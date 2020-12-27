@@ -1,4 +1,4 @@
-#### Client-Side
+#### Server-Side
 ```lua
 Player.ShowNotification(Message)
 ```
@@ -11,5 +11,6 @@ Player.ShowNotification(Message)
 
 #### Example
 ```lua
-Player.ShowNotification("Test")
+local _Player = Player(source)
+_Player.ShowNotification("Test")
 ```
