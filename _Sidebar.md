@@ -13,6 +13,7 @@
 [Player:DeathDetection](https://github.com/Dislaik/zombieoutbreak/wiki/Player:DeathDetection)  
 
 *Functions*  
+[Register.Clothes](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Clothes)  
 [Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/ShowNotification)  
 ***
 **Server Side**  
@@ -21,7 +22,6 @@
 
 *Functions*  
 [Register.Item](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Item)  
-[Register.Clothes](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Clothes)  
 [Player.Identifier](https://github.com/Dislaik/zombieoutbreak/wiki/Identifier)  
 [Player.Exists](https://github.com/Dislaik/zombieoutbreak/wiki/Exists)  
 [Player.GetIdentity](https://github.com/Dislaik/zombieoutbreak/wiki/GetIdentity)  
