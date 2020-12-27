@@ -2,7 +2,6 @@
 [Installation](https://github.com/Dislaik/zombieoutbreak/wiki/Installation)
 
 **Scripting Manual**  
- 
 [Modules](https://github.com/Dislaik/zombieoutbreak/wiki/Modules)  
 
 *Data*  
