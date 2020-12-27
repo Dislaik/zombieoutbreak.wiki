@@ -38,5 +38,6 @@
 [Player.RemoveWeapon](https://github.com/Dislaik/zombieoutbreak/wiki/RemoveWeapon)  
 [Player.AddWeaponAmmo](https://github.com/Dislaik/zombieoutbreak/wiki/AddWeaponAmmo)  
 [Player.RemoveWeaponAmmo](https://github.com/Dislaik/zombieoutbreak/wiki/RemoveWeaponAmmo)  
+[Player.HasWeapon](https://github.com/Dislaik/zombieoutbreak/wiki/HasWeapon)  
 [Player.CurrentWeight](https://github.com/Dislaik/zombieoutbreak/wiki/CurrentWeight)  
 [Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/ShowNotification)  
