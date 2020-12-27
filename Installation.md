@@ -24,3 +24,5 @@ ensure zombieoutbreak
 ```
 
 3. Add database `zombieoutbreak.sql` to your server
+
+> **_NOTE:_**  If you have any problem with the installation or framework itself, let me know in [Issues](https://github.com/Dislaik/zombieoutbreak/issues)
