@@ -13,11 +13,13 @@
 [Translation](https://github.com/Dislaik/zombieoutbreak/wiki/translation)
 ***
 **Client Side**  
+*Events*  
 
 *Functions*  
 [Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/ShowNotification_)  
 ***
 **Server Side**  
+*Events*  
 
 *Functions*  
 [Register.Item](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Item)  
