@@ -1,13 +1,13 @@
 [Home](https://github.com/Dislaik/zombieoutbreak/wiki)  
-[Installation](https://github.com/Dislaik/zombieoutbreak/wiki/installation)
+[Installation](https://github.com/Dislaik/zombieoutbreak/wiki/Installation)
 
 **Scripting Manual**  
  
-[Modules](https://github.com/Dislaik/zombieoutbreak/wiki/modules)  
+[Modules](https://github.com/Dislaik/zombieoutbreak/wiki/Modules)  
 
 *Data*  
-[Config](https://github.com/Dislaik/zombieoutbreak/wiki/config)  
-[Translation](https://github.com/Dislaik/zombieoutbreak/wiki/translation)
+[Config](https://github.com/Dislaik/zombieoutbreak/wiki/Config)  
+[Translation](https://github.com/Dislaik/zombieoutbreak/wiki/Translation)
 ***
 **Client Side**  
 *Events*  
