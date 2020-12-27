@@ -12,15 +12,15 @@ Player.HasItem(Item)
 #### Example
 ```lua
 local _Player = Player(source)
-local HasItem, Count = _Player.HasItem("<Item>")
+local HasItem, Count = _Player.HasItem("item")
 if HasItem then
-   print("Player has <Item> x".. Count .." in his inventory")
+   print("Player has item x".. Count .." in his inventory")
 end
 
 -- or
 
-if _Player.HasItem("<Item>") then
-    print("Player has <Item> in his inventory")
+if _Player.HasItem("item") then
+    print("Player has item in his inventory")
 end
 
 ```
