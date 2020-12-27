@@ -13,7 +13,7 @@
 [Player:DeathDetection](https://github.com/Dislaik/zombieoutbreak/wiki/Player:DeathDetection)  
 
 *Functions*  
-[Register.Clothes](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Clothes)  
+[Register.Clothes](https://github.com/Dislaik/zombieoutbreak/wiki/Register.Clothes)  
 [Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/ShowNotification)  
 ***
 **Server Side**  
