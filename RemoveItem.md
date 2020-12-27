@@ -13,5 +13,5 @@ Player.RemoveItem(Item, Count)
 #### Example
 ```lua
 local _Player = Player(source)
-_Player.RemoveItem("<Item>", 1)
+_Player.RemoveItem("item", 1)
 ```
