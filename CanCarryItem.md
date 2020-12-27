@@ -13,8 +13,8 @@ Player.CanCarryItem(Item, Count)
 #### Example
 ```lua
 local _Player = Player(source)
-if _Player.CanCarryItem("<Item>", 1) then
-    _Player.AddItem("<Item>", 1)
+if _Player.CanCarryItem("item", 1) then
+    _Player.AddItem("item", 1)
 else
    print("Player can't carry more items")
 end
