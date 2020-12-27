@@ -2,7 +2,7 @@
 ```lua
 Player.AddWeapon(WeaponName, Ammo, Components, Tint)
 ```
-> *This function add items to player inventory*
+> *This function add a weapon to player inventory*
 
 #### Arguments
 | Argument | Type | Optional | Default Value | Explanation |
