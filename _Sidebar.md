@@ -3,7 +3,7 @@
 
 **Scripting Manual**  
  
-[Modules](https://github.com/Dislaik/zombieoutbreak/wiki/Modules)  
+[Modules](https://github.com/Dislaik/zombieoutbreak/wiki/modules)  
 
 *Data*  
 [Config](https://github.com/Dislaik/zombieoutbreak/wiki/config)  
