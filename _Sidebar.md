@@ -2,11 +2,8 @@
 [Installation](https://github.com/Dislaik/zombieoutbreak/wiki/installation)
 
 **Scripting Manual**  
-
-*Modules*  
-[Client](https://github.com/Dislaik/zombieoutbreak/wiki/client)  
-[Client-Server](https://github.com/Dislaik/zombieoutbreak/wiki/client-server)  
-[Server](https://github.com/Dislaik/zombieoutbreak/wiki/server)  
+ 
+[Modules](https://github.com/Dislaik/zombieoutbreak/wiki/Modules)  
 
 *Data*  
 [Config](https://github.com/Dislaik/zombieoutbreak/wiki/config)  
