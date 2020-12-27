@@ -21,6 +21,7 @@
 
 *Functions*  
 [Register.Item](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Item)  
+[Register.Clothes](https://github.com/Dislaik/zombieoutbreak/wiki/Register-Clothes)  
 [Player.Identifier](https://github.com/Dislaik/zombieoutbreak/wiki/Identifier)  
 [Player.Exists](https://github.com/Dislaik/zombieoutbreak/wiki/Exists)  
 [Player.GetIdentity](https://github.com/Dislaik/zombieoutbreak/wiki/GetIdentity)  
