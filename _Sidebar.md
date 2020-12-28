@@ -14,7 +14,10 @@
 
 *Functions*  
 [Register.Clothes](https://github.com/Dislaik/zombieoutbreak/wiki/Register.Clothes)  
-[Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/ShowNotification)  
+[Player.Shooting](https://github.com/Dislaik/zombieoutbreak/wiki/Player.Shooting)  
+[Player.Running](https://github.com/Dislaik/zombieoutbreak/wiki/Player.Running)  
+[Player.Driving](https://github.com/Dislaik/zombieoutbreak/wiki/Player.Driving)  
+[Player.ShowNotification](https://github.com/Dislaik/zombieoutbreak/wiki/Player.ShowNotification)  
 ***
 **Server Side**  
 *Events*  
