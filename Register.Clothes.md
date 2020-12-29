@@ -12,6 +12,23 @@ Register.Clothes(Item, Sex, Component, DrawableId)
 | Component | integer | No | - | Component of skin |
 | DrawableId | integer | No | - | DrawableId of component |
 
+#### Components
+| Component | Id |
+|-----------|-----|
+| Hat | 0 |
+| Glasses | 1 |
+| Earrings | 2 |
+| Watch | 3 |
+| Bracelet | 4 |
+| Mask | 5 |
+| Accessory | 6 |
+| Tshirt | 7 |
+| Gloves | 8 |
+| Armor | 9 |
+| Bag | 10 |
+| Pants | 11 |
+| Shoes | 12 |
+
 #### Example
 ```lua
 Register.Clothes("test", "Male", 0, 52)
