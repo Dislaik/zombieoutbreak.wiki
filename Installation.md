@@ -1,5 +1,6 @@
 ## Requirements
 - [mysql-async](https://github.com/brouznouf/fivem-mysql-async)
+- Server Artifacts version +3325
 
 ## Installation
 
